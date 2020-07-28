@@ -26,6 +26,10 @@ You fork is a separate entity from the official repository.  In order to update 
 
     git remote add upstream https://github.com/NOAA-EMC/GSI
 
+**If you are on Luna or Surge, please use:**
+
+    git remote add upstream git@github.com:NOAA-EMC/GSI.git
+
 2. Use git remote -v to ensure that the new upstream is properly set.  Output should be similar to
 
 >     [Michael.Lueken@v72a3 ush]$ git remote -v
