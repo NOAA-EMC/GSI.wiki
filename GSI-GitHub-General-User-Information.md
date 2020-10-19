@@ -22,9 +22,9 @@ to clone my personal fork into my workspace.
 
 Before compiling the GSI and running regression tests, please use the following commands in your local working copy:
 
-module purge
-module use $PWD/modulefiles
-module load modulefile.ProdGSI.$machine (where $machine is the NOAA machine you are working on)
+1. module purge
+2. module use $PWD/modulefiles
+3. module load modulefile.ProdGSI.$machine (where $machine is the NOAA machine you are working on)
 
 This will ensure that all modules required to compile the GSI, EnKF, and utilities are loaded before beginning the build process.
 
