@@ -18,6 +18,16 @@ git clone --recursive git@github.com:MichaelLueken-NOAA/GSI.git
 
 to clone my personal fork into my workspace.
 
+# Compiling the GSI on various NOAA machines
+
+Before compiling the GSI and running regression tests, please use the following commands in your local working copy:
+
+module purge
+module use $PWD/modulefiles
+module load modulefile.ProdGSI.$machine (where $machine is the NOAA machine you are working on)
+
+This will ensure that all modules required to compile the GSI, EnKF, and utilities are loaded before beginning the build process.
+
 # Updating your Fork when the Official Repository is Updated
 
 You fork is a separate entity from the official repository.  In order to update your fork with changes in the official repository, you will need to add a remote upstream to your local repository.  To do this:
