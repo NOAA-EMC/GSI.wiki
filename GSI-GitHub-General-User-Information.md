@@ -89,4 +89,18 @@ Pull requests should be prepared similar to how code was prepared for code revie
 
 4. Please create the PR using the forked master
 
+# How to rebase the master into your active PR
+
+When changes are merged to the NOAA-EMC/GSI master that overlap with changes that you have made in your PR, you will need to rebase the master into your work (to correct conflicts between the authoritative repo and your fork).  To do this:
+
+1) git remote add upstream https://github.com/NOAA-EMC/GSI.git
+2) git remote update
+3) git rebase upstream/master
+4) Correct the conflicts that appear.
+5) git rebase --continue
+6) git commit --amend
+7) git push origin master --force
+
+
+
 This wiki will continue to be updated as we transition fully to GitHub (and remove ourselves from VLab).
