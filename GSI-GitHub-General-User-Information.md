@@ -60,15 +60,19 @@ You fork is a separate entity from the official repository.  In order to update 
 
     git merge upstream/master
 
-6. Handle potential conflicts
+6. Ensure that your fix and libsrc submodules are updated
 
-7. Push updated forked master to forked repository
+    git submodule update
+
+7. Handle potential conflicts
+
+8. Push updated forked master to forked repository
 
     git push origin master
 
-8. Checkout and merge updated master to personal branch
+9. Checkout and merge updated master to personal branch
 
-9. Push the personal branch back to the fork.
+10. Push the personal branch back to the fork.
 
 # Preparing a Pull Request (PR)
 
