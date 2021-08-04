@@ -1,4 +1,4 @@
-Welcome to the GSI wiki! Most of the necessary information for creating branches and running the regression tests will remain on Redmine until we are able to fully work within GitHub.  Please see the [VLab GSI wiki](https://vlab.ncep.noaa.gov/redmine/projects/comgsi/wiki) for lots of good information.
+Welcome to the GSI wiki! Most of the necessary information for creating branches and running the regression tests will remain on Redmine until we are able to fully work within GitHub.  Please see the [VLab GSI wiki](https://vlab.noaa.gov/redmine/projects/comgsi/wiki) for lots of good information.
 
 There are several differences between how things were done on VLab versus GitHub.  I will go over the GitHub specific changes now.
 
