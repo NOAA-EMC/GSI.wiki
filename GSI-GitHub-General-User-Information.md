@@ -58,7 +58,7 @@ You fork is a separate entity from the official repository.  In order to update 
 
 5. Merge the upstream (official) master to forked master
 
-    git merge upstream/master
+    git merge upstream/develop
 
 6. Ensure that your fix and libsrc submodules are updated
 
@@ -99,7 +99,7 @@ When changes are merged to the NOAA-EMC/GSI master that overlap with changes tha
 
 1) git remote add upstream https://github.com/NOAA-EMC/GSI.git
 2) git remote update
-3) git rebase upstream/master
+3) git rebase upstream/develop
 4) Correct the conflicts that appear.
 5) git rebase --continue
 6) git commit --amend
