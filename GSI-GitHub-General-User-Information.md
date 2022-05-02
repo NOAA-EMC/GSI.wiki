@@ -56,7 +56,7 @@ You fork is a separate entity from the official repository.  In order to update 
 
     git checkout master
 
-5. Merge the upstream (official) master to forked master
+5. Merge the upstream (official) develop to forked master
 
     git merge upstream/develop
 
@@ -93,9 +93,9 @@ Pull requests should be prepared similar to how code was prepared for code revie
 
 4. Please create the PR using the forked master
 
-# How to rebase the master into your active PR
+# How to rebase the develop branch into your active PR
 
-When changes are merged to the NOAA-EMC/GSI master that overlap with changes that you have made in your PR, you will need to rebase the master into your work (to correct conflicts between the authoritative repo and your fork).  To do this:
+When changes are merged to the NOAA-EMC/GSI develop branch that overlap with changes that you have made in your PR, you will need to rebase the develop branch into your work (to correct conflicts between the authoritative repo and your fork).  To do this:
 
 1) git remote add upstream https://github.com/NOAA-EMC/GSI.git
 2) git remote update
