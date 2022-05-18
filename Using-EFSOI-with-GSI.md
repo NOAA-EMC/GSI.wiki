@@ -2,6 +2,8 @@ _last edited May 18, 2022_
 
 # Quick Start
 
+## Code, building, and experiment setup
+
 To use EFSOI, you need to clone the forked global-workflow repository, then checkout the EFSOI branch, then run the usual sequence of scripts. This branch of global-workflow will clone a fork of GSI and checkout the EFSOI development branch. The forked global-workflow repository is merged with the March 10, 2022 hash of the global-workflow develop branch; the forked GSI repository is merged with the May 9, 2022  GSI develop branch. Note that this post-dates the GSI hash a62dec6 of Dec 14, 2021 that the official global-workflow uses.  At the time of this writing EFSOI works on Orion and WCOSS.
 
 To set up the current global-workflow repository with the latest EFSOI development:
