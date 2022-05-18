@@ -7,7 +7,9 @@ To use EFSOI, you need to clone the forked global-workflow repository, then chec
 To set up the current global-workflow repository where EFSOI is being merged with v16, debugged and tested:
 
 `git clone --recursive https://github.com/AndrewEichmann-NOAA/global-workflow.git`
+
 `cd global-workflow/`
+
 `git checkout feature/EFSOI`
 
 and then checkout, build, and link global-workflow as usual.
