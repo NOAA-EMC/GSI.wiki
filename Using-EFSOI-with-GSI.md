@@ -30,5 +30,5 @@ During the first complete cycle, the gdaseupdfsoi task - the ensemble update wit
 
 One result of this process is that the EFSOI-specific data, stored in efsoigdas directories similar to enkfgdas directories, has to be kept on disk for a longer time than the other data files, and can eat up space. Likewise the osense files are several hundred MB for each cycle. These osense files can be analyzed with scripts in `sorc/gsi.fd/util/EFSOI_Utilities/scripts`.
 
+[[https://github.com/AndrewEichmann-NOAA/EFSOI-wiki-images/blob/main/EFSOIworkflow.png|width=700px]]
 
- 
