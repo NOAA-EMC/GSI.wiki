@@ -1,8 +1,8 @@
-last edited May 18, 2022
+_last edited May 18, 2022_
 
 # Quick Start
 
-To use up EFSOI, you need to clone the forked global-workflow repository, then checkout the EFSOI branch, then run the usual sequence of scripts. This branch of global-workflow will clone a fork of GSI and checkout the EFSOI development branch. The forked global-workflow repository is merged with the Feb 2, 2022 release of global-workflow develop branch, to be used for development on Orion; the forked GSI repository is merged with the Jan. 25, 2022 release GSI master branch. Note that this post-dates the gfsda.v16.1.0 GSI tag that the official global-workflow uses. One current result of this is that the radiation and monitoring packages of GSI are not linked and are turned off in the vrfy task. This may be remedied by manually linking to a separate build of the gfsda.v16.1.0 GSI tag, but should be fixed in a future release. At the time of this writing EFSOI works on Orion, with WCOSS expected soon, and Hera possibly to come.
+To use EFSOI, you need to clone the forked global-workflow repository, then checkout the EFSOI branch, then run the usual sequence of scripts. This branch of global-workflow will clone a fork of GSI and checkout the EFSOI development branch. The forked global-workflow repository is merged with the March 10, 2022 hash of the global-workflow develop branch; the forked GSI repository is merged with the May 9, 2022  GSI develop branch. Note that this post-dates the GSI hash a62dec6 of Dec 14, 2021 that the official global-workflow uses.  At the time of this writing EFSOI works on Orion and WCOSS.
 
 To set up the current global-workflow repository where EFSOI is being merged with v16, debugged and tested:
 
