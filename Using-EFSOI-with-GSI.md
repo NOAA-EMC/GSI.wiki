@@ -1,4 +1,4 @@
-_last edited May 18, 2022_
+_last edited June 9, 2022_
 
 # Quick Start
 
@@ -43,4 +43,6 @@ Plot by Rahul Mahajan
 
 A given cycle's forecast background and analysis are both used to initialize 24-hour forecasts. These forecasts are then compared to a verifying analysis to obtain the respective errors of the two forecasts. The difference in the errors at each observation point are traced back to their respective observations using the following equation:
 
+[[https://github.com/AndrewEichmann-NOAA/EFSOI-wiki-images/blob/main/FSOIequation.png|width=700px]]
 
+[[https://github.com/AndrewEichmann-NOAA/EFSOI-wiki-images/blob/main/EFSOIequation.png|width=700px]]
