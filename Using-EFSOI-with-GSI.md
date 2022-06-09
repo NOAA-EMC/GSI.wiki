@@ -38,17 +38,26 @@ Ensemble Forecast Sensitivity to Observation Impacts is based on a method develo
 uses a model adjoint and the Kalman gain to determine the positive or negative impact of individual assimilated 
 observations on the error of a forecast relative to a verifying analysis. The state vector plot below illustrates the concept.
 
-[[https://github.com/AndrewEichmann-NOAA/EFSOI-wiki-images/blob/main/EFSOIstatediagram.png|width=700px]]
+  [[https://github.com/AndrewEichmann-NOAA/EFSOI-wiki-images/blob/main/EFSOIstatediagram.png|width=700px]]
 Plot by Rahul Mahajan
 
-The forecast background Xb and analysis Xa of a given cycle are both used to initialize 24-hour forecasts, Xfa and Xfb. These forecasts  are then compared to a verifying analysis Xt to obtain the respective errors of the two forecasts. The difference in the errors at each observation point are traced back to their respective assimilated observations using the following equation:
+The forecast background **X**_b_ and analysis **X**_a_ of a given cycle are both used to initialize forecasts, **X**_fa_ and **X**_fb_. These forecasts are then compared to a verifying analysis **X**_t_ to obtain the respective errors of the two forecasts. The difference in the errors at each observation point are traced back to their respective assimilated observations using the following equation:
 
-[[https://github.com/AndrewEichmann-NOAA/EFSOI-wiki-images/blob/main/FSOIequation.png|width=700px]]
+  [[https://github.com/AndrewEichmann-NOAA/EFSOI-wiki-images/blob/main/FSOIequation.png|width=700px]]
+
+
+
+***
+
 
 Kalnay et al. (2012) developed a method to use ensemble forecasts and observation error covariance in lieu of an adjoint and Kalman gain:
 
-[[https://github.com/AndrewEichmann-NOAA/EFSOI-wiki-images/blob/main/EFSOIequation.png|width=700px]]
+  [[https://github.com/AndrewEichmann-NOAA/EFSOI-wiki-images/blob/main/EFSOIequation.png|width=700px]]
 
+***
 
+In more concrete terms within GDAS and global-workflow, the these variables are represented as follows:
 
 [[https://github.com/AndrewEichmann-NOAA/EFSOI-wiki-images/blob/main/EFSOIGDAS.png|width=700px]]
+
+where the green terms are stored in the initial "osense file" generated during the EFSOI-specific ensemble update task (gdaseupdfsoi) for a given cycle, and the values used for the forecast perturbation are in 24-hour ensemble member forecasts. The forecast errors are calculated using a 24-hour forecast initialized 
