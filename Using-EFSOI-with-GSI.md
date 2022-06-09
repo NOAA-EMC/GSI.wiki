@@ -43,15 +43,9 @@ observations on the error of a forecast relative to a verifying analysis. The st
   [[https://github.com/AndrewEichmann-NOAA/EFSOI-wiki-images/blob/main/EFSOIstatediagram.png|width=700px]]
 Plot by Rahul Mahajan
 
-The forecast background **X**_b_ and analysis **X**_a_ of a given cycle are both used to initialize forecasts, **X**_fa_ and **X**_fb_. These forecasts are then compared to a verifying analysis **X**_t_ to obtain the respective errors of the two forecasts. The difference in the errors at each observation point are traced back to their respective assimilated observations using the following equation:
+The forecast background **X**_b_ and analysis **X**_a_ of a given cycle are both used to initialize forecasts, **X**_af_ and **X**_bf_. These forecasts are then compared to a verifying analysis **X**_t_ to obtain the respective errors of the two forecasts. The difference in the errors at each observation point are traced back to their respective assimilated observations using the following equation:
 
   [[https://github.com/AndrewEichmann-NOAA/EFSOI-wiki-images/blob/main/FSOIequation.png|width=700px]]
-
-### References:
-
-Kalnay, E., Ota., Y., Miyoshi, T. and Liu, J. 2012. A simpler formulation of forecast sensitivity to observations: application to ensemble Kalman filters. Tellus, 64A, 18462
-
-Ota., Y., Derber., J., Kalnay., E. and Miyoshi., T., 2013, Ensemble-Based Observation Impact Estimates Using the NCEP GFS. Tellus, 65A, 20038
 
 
 ***
@@ -61,11 +55,17 @@ Kalnay et al. (2012) developed a method to use ensemble forecasts and observatio
 
   [[https://github.com/AndrewEichmann-NOAA/EFSOI-wiki-images/blob/main/EFSOIequation.png|width=700px]]
 
-***
+### References:
+
+Kalnay, E., Ota., Y., Miyoshi, T. and Liu, J. 2012. A simpler formulation of forecast sensitivity to observations: application to ensemble Kalman filters. Tellus, 64A, 18462
+
+Ota., Y., Derber., J., Kalnay., E. and Miyoshi., T., 2013, Ensemble-Based Observation Impact Estimates Using the NCEP GFS. Tellus, 65A, 20038
+
+
 
 ## EFSOI in GDAS and global-workflow
 
-In more concrete terms within GDAS and global-workflow, the these variables are represented as follows:
+In more concrete terms within GDAS and global-workflow, the variables in the EFSOI equation are represented as follows:
 
 [[https://github.com/AndrewEichmann-NOAA/EFSOI-wiki-images/blob/main/EFSOIGDAS.png|width=700px]]
 
