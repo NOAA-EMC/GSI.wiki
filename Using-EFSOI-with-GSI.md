@@ -34,5 +34,13 @@ One result of this process is that the EFSOI-specific data, stored in efsoigdas 
 
 # From Theory to Practice 
 
+Ensemble Forecast Sensitivity to Observation Impacts is based on a method developed in Langland and Baker (2004) that 
+uses a model adjoint and the Kalman gain to determine the positive or negative impact of individual assimilated 
+observations on the error of a forecast relative to a verifying analysis. The state vector plot below illustrates the concept.
+
 [[https://github.com/AndrewEichmann-NOAA/EFSOI-wiki-images/blob/main/EFSOIstatediagram.png|width=700px]]
+Plot by Rahul Mahajan
+
+A given cycle's forecast background and analysis are both used to initialize 24-hour forecasts. These forecasts are then compared to a verifying analysis to obtain the respective errors of the two forecasts. The difference in the errors at each observation point are traced back to their respective observations using the following equation:
+
 
