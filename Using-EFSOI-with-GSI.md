@@ -32,3 +32,7 @@ One result of this process is that the EFSOI-specific data, stored in efsoigdas 
 
 [[https://github.com/AndrewEichmann-NOAA/EFSOI-wiki-images/blob/main/EFSOIworkflow.png|width=700px]]
 
+# From Theory to Practice 
+
+[[https://github.com/AndrewEichmann-NOAA/EFSOI-wiki-images/blob/main/EFSOIstatediagram.png|width=700px]]
+
