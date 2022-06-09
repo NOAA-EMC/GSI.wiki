@@ -47,7 +47,7 @@ The forecast background **X**_b_ and analysis **X**_a_ of a given cycle are both
 
   [[https://github.com/AndrewEichmann-NOAA/EFSOI-wiki-images/blob/main/FSOIequation.png|width=700px]]
 
-###References:
+### References:
 
 Kalnay, E., Ota., Y., Miyoshi, T. and Liu, J. 2012. A simpler formulation of forecast sensitivity to observations: application to ensemble Kalman filters. Tellus, 64A, 18462
 
