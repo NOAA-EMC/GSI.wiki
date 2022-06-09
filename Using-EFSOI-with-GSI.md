@@ -34,7 +34,7 @@ One result of this process is that the EFSOI-specific data, stored in efsoigdas 
 
 # From Theory to Practice 
 
-## Background literature
+## Background
 
 Ensemble Forecast Sensitivity to Observation Impacts is based on a method developed in Langland and Baker (2004) that 
 uses a model adjoint and the Kalman gain to determine the positive or negative impact of individual assimilated 
@@ -47,6 +47,11 @@ The forecast background **X**_b_ and analysis **X**_a_ of a given cycle are both
 
   [[https://github.com/AndrewEichmann-NOAA/EFSOI-wiki-images/blob/main/FSOIequation.png|width=700px]]
 
+###References:
+
+Kalnay, E., Ota., Y., Miyoshi, T. and Liu, J. 2012. A simpler formulation of forecast sensitivity to observations: application to ensemble Kalman filters. Tellus, 64A, 18462
+
+Ota., Y., Derber., J., Kalnay., E. and Miyoshi., T., 2013, Ensemble-Based Observation Impact Estimates Using the NCEP GFS. Tellus, 65A, 20038
 
 
 ***
