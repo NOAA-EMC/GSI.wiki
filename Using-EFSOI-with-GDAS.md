@@ -86,24 +86,24 @@ The following tables document the contents of the osense file. The first is for 
 
 
 
-* #  real(r_single)  :: obfit_prior        ! Observation fit to the first guess
-* #  real(r_single)  :: obsprd_prior       ! Spread of observation prior
-* #  real(r_single)  :: ensmean_obnobc     ! Ensemble mean first guess (no bias correction)
-* #  real(r_single)  :: ensmean_o
+*  real(r_single)  :: obfit_prior        ! Observation fit to the first guess
+*  real(r_single)  :: obsprd_prior       ! Spread of observation prior
+*  real(r_single)  :: ensmean_obnobc     ! Ensemble mean first guess (no bias correction)
+*  real(r_single)  :: ensmean_o
 * b         ! Ensemble mean first guess (bias corrected)
-* #  real(r_single)  :: ob                 ! Observation value
-* #  real(r_single)  :: oberrvar           ! Observation error variance
-* #  real(r_single)  :: lon                ! Longitude
-* #  real(r_single)  :: lat                ! Latitude
-* #  real(r_single)  :: pres               ! Pressure
-* #  real(r_single)  :: time               ! Observation time
-* #  real(r_single)  :: oberrvar_orig      ! Original error variance
-* #  integer(i_kind) :: stattype           ! Observation type
-* #  character(len=20) :: obtype           ! Observation element / Satellite name
-* #  integer(i_kind) :: indxsat            ! Satellite index (channel) set to zero
-* #  real(r_single)  :: osense_kin         ! Observation sensitivity (kinetic energy) [J/kg]
-* #  real(r_single)  :: osense_dry         ! Observation sensitivity (Dry total energy) [J/kg]
-* #  real(r_single)  :: osense_moist       ! Observation sensitivity (Moist total energy) [J/kg]
+*  real(r_single)  :: ob                 ! Observation value
+*  real(r_single)  :: oberrvar           ! Observation error variance
+*  real(r_single)  :: lon                ! Longitude
+*  real(r_single)  :: lat                ! Latitude
+*  real(r_single)  :: pres               ! Pressure
+*  real(r_single)  :: time               ! Observation time
+*  real(r_single)  :: oberrvar_orig      ! Original error variance
+*  integer(i_kind) :: stattype           ! Observation type
+*  character(len=20) :: obtype           ! Observation element / Satellite name
+*  integer(i_kind) :: indxsat            ! Satellite index (channel) set to zero
+*  real(r_single)  :: osense_kin         ! Observation sensitivity (kinetic energy) [J/kg]
+*  real(r_single)  :: osense_dry         ! Observation sensitivity (Dry total energy) [J/kg]
+*  real(r_single)  :: osense_moist       ! Observation sensitivity (Moist total energy) [J/kg]
 
 
 
