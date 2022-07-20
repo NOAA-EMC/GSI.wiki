@@ -1,8 +1,8 @@
 # Current Status
 
-_last edited June 30, 2022_
+_last edited July 20, 2022_
 
-The EFSOI code and scripts are merged with the GSI develop branch, and have a preliminary approval to be merged with the global-workflow development branch. As of this writing, global-workflow develop does not function with cycling, and GSI develop does not work outside of WCOSS2, so the global-workflow development fork is most likely to work.
+The EFSOI code and scripts are merged with the GSI-utils develop branch, and have a preliminary approval to be merged with the global-workflow development branch. As of this writing, the rewriting of workflow scripts in global-workflow require the re-addition of the EFSOI-aware portions, and that is currently being worked on.
 
 # Quick Start
 
