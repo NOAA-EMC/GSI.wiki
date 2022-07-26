@@ -88,8 +88,18 @@ where the green terms are stored in the initial "osense file" generated during t
 # Tools for Analysis
 # Developer Notes
 
+## Location of EFSOI-relevant code
 
-The osense file 
+The code to run EFSOI is spread out over three repositories: GSI-util for the EFSOI-exclusive Fortran code and Python scripts for analysis, GSI for libraries in enkf and gsi, and global-workflow for scripts to run within a cycling experiment.
+
+### GSI-util 
+
+### GSI
+
+### global-workflow 
+
+
+##The osense file 
 
 The osense file output by both the EnKF executable during the ensemble update task, and EFSOI executable during the efsoi task. The update outputs the statistical information of each assimilated observation required to perform the EFSOI calculation, where the EFSOI executable reads it in, and then overwrites it with the same information plus the observation sensitivities. 
 
