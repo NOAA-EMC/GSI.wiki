@@ -111,10 +111,12 @@ The filenames ending in `_efsoi.f90` were originally from similar files under th
 
 ### GSI
 
+The EFSOI code links a number of modules as libraries in the GSI code, generally parameter setting, file I/O, MPI handling, and the like. Of particular interest is the source code in `enkf_obs_sensitivity.f90`, which contains the code for reading and writing the osense file. This can be helpful for understanding the contents of the file, and modifying it if necessary. Apparently it is not otherwise used by the enkf executable, and so changes to it will not affect anything anything else. Bear in mind that the format has to match between writing and reading subroutines.
+
 ### global-workflow 
 
 
-##The osense file 
+## The osense file 
 
 The osense file output by both the EnKF executable during the ensemble update task, and EFSOI executable during the efsoi task. The update outputs the statistical information of each assimilated observation required to perform the EFSOI calculation, where the EFSOI executable reads it in, and then overwrites it with the same information plus the observation sensitivities. 
 
