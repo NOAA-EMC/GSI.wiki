@@ -138,9 +138,11 @@ The tasks `ecenfsoi`, `esfcfsoi`, `efcsfsoi`, and `eposfsoi`, the j-jobs call th
 * `scripts/exgdas_efsoi_update.sh`
 * `scripts/exgdas_efsoi.sh`
 
-The `eupdfsoi` script `scripts/exgdas_efsoi_update.sh` is fairly similar to `scripts/exgdas_enkf_update.sh`, and `scripts/exgdas_efsoi.sh` is a stripped down version of the same.
+The `eupdfsoi` script `scripts/exgdas_efsoi_update.sh` is fairly similar to `scripts/exgdas_enkf_update.sh`, and `scripts/exgdas_efsoi.sh` is a stripped down version of the same. There is also an EFSOI-specific block in `ush/forecast_predet.sh`, downstream of the ensemble forecast script.
 
-Each EFSOI-specific task also has its own config file in `parm/config/` that gets copied into the experiment directory, as well as entries in  `parm/config/config.resources` and the machine-specific settings in the `env` directory. 
+Each EFSOI-specific task also has its own config file in `parm/config/` that gets copied into the experiment directory, as well as entries in  `parm/config/config.resources` and the machine-specific settings in the `env` directory.
+
+There are also blocks in `jobs/rocoto/earc.sh`,  `config/config.earc`, and `ush/hpssarch_gen.sh` to handle EFSOI-specific archiving. 
 
 
 
