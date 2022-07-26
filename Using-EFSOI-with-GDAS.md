@@ -144,7 +144,7 @@ Each EFSOI-specific task also has its own config file in `parm/config/` that get
 
 There are also blocks in `jobs/rocoto/earc.sh`,  `config/config.earc`, and `ush/hpssarch_gen.sh` to handle EFSOI-specific archiving. 
 
-
+Finally, there are sections the workflow setup scripts `workflow/applications.py`, `workflow/rocoto/workflow_tasks.py`, and `/workflow/rocoto/workflow_xml.py` which handle setting up the EFSOI workflow if `DO_EFSOI="YES"` is detected in `config.base` when setting up an experiment.
 
 ## The osense file 
 
