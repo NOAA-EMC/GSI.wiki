@@ -94,6 +94,21 @@ The code to run EFSOI is spread out over three repositories: GSI-util for the EF
 
 ### GSI-util 
 
+Everything in this repository is under `src/EFSOI_Utilities/`, with the Fortran in `src/EFSOI_Utilities/src` and Python scripts in `src/EFSOI_Utilities/scripts`. Under `src/EFSOI_Utilities/fix` is a version of the file `global_anavinfo.l127.txt` from the GSI `fix` directory that is identical except for an entry for the EFSOI executable.  At the time of this writing the location of this file is assigned to ANAVINFO in the config.efso in the experiment directory, though it should be merged with the regular fix file.
+
+The files under src are as follows:
+
+* efsoi.f90
+* efsoi_main.f90
+* gridio_efsoi.f90
+* loadbal_efsoi.f90
+* loc_advection.f90
+* scatter_chunks_efsoi.f90
+* statevec_efsoi.f90
+
+The filenames ending in `_efsoi.f90` were originally from similar files under the EnKF code in GSI as for various reason they could not be used as is as libraries. Otherwise effort has been made to reduced code duplication, and certain modules are linked from the EnKF and GSI code. As such the GSI-utils build needs to told the location as `gsi_ROOT` and `enkf_ROOT`, as described in the GSI-utils `INSTALL.md`. This is done automatically in the global-workflow build, and that is probably the easiest context to do development here.
+
+
 ### GSI
 
 ### global-workflow 
