@@ -115,6 +115,34 @@ The EFSOI code links a number of modules as libraries in the GSI code, generally
 
 ### global-workflow 
 
+The global-workflow repository contains the configuration files and scripts necessary to run the tasks needed to complete the EFSOI algorithm. Each of the EFSOI-specific tasks (`eupdfsoi`, `ecenfsoi`, `esfcfsoi`, `efcsfsoi`, `eposfsoi`, and `efsoi`) has their own rocoto script:
+
+* `jobs/rocoto/eupdfsoi.sh`
+* `jobs/rocoto/esfcfsoi.sh`
+* `jobs/rocoto/ecenfsoi.sh`
+* `jobs/rocoto/efcsfsoi.sh`
+* `jobs/rocoto/eposfsoi.sh`
+* `jobs/rocoto/efsoi.sh`
+
+...which in turn calls its respective j-job:
+
+* `jobs/JGDAS_EFSOI_UPDATE`
+* `jobs/JGDAS_EFSOI_ECEN`
+* `jobs/JGDAS_EFSOI_SFC`
+* `jobs/JGDAS_EFSOI_FCST`
+* `jobs/JGDAS_EFSOI_POST`
+* `jobs/JGDAS_EFSOI`
+
+The tasks `ecenfsoi`, `esfcfsoi`, `efcsfsoi`, and `eposfsoi`, the j-jobs call the scripts used for the corresponding regular task, after setting variables specific to EFSOI tasks. The EFSOI tasks `eupdfsoi` and `efsoi` have their own run scripts:
+
+* `scripts/exgdas_efsoi_update.sh`
+* `scripts/exgdas_efsoi.sh`
+
+The `eupdfsoi` script `scripts/exgdas_efsoi_update.sh` is fairly similar to `scripts/exgdas_enkf_update.sh`, and `scripts/exgdas_efsoi.sh` is a stripped down version of the same.
+
+Each EFSOI-specific task also has its own config file in `parm/config/` that gets copied into the experiment directory, as well as entries in  `parm/config/config.resources` and the machine-specific settings in the `env` directory. 
+
+
 
 ## The osense file 
 
