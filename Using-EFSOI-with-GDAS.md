@@ -20,19 +20,26 @@ To set up the current global-workflow repository with the latest EFSOI developme
 
 and then checkout, build, and link global-workflow as usual.
 
-Run `ush/rocoto/setup_expt.py` as usual for a cycling experiment. For testing 20-member ensembles suffices, and 80-member are used for experiments.  GFS need not be run run separately. 
+Run `workflow/setup_expt.py` as usual for a cycling experiment. For testing 20-member ensembles suffices, and 80-member are used for experiments.  GFS need not be run run separately. 
 
 In `config.base` in your expdir, set
 
 `export  DO_EFSOI="YES"`
 
-Then run `ush/rocoto/setup_workflow.py` from the EFSOI build of global-workflow. This will set up the workflow with the extra EFSOI tasks. The experiment can be started as usual.
+Also, per the global-workflow instructions for cycling experiments, set the following:
+
+`imp_physics from 8 (Thompson) to 11 (GFDL)`
+
+`CCPP_SUITE to FV3_GFS_v16 (or another suite that uses GFDL)`
+
+
+Then run `workflow/setup_xml.py` from the EFSOI build of global-workflow. This will set up the workflow with the extra EFSOI tasks. The experiment can be started as usual.
 
 ## What Should Happen
 
 During the first complete cycle, the `gdaseupdfsoi` task - the ensemble update with settings specific to EFSOI - will run with the same priority as `gdaseupd`, leading to a parallel set of EFSOI-specific gdas tasks ending with post-processing. In the first complete cycle, the first 30-hour ensemble forecast (metatask `gdasefmnfsoi`) is generated, and the `gdasefsoi` task will never run. During the second complete cycle, the forecast will be made again for 30 hours, and post-processed to generate 24-hour and 30-hour ensemble means. The `gdasefsoi` task in this cycle will sit idle until the cycle 24 hours subsequent is active and creates the verifying analysis. The `gdasefsoi` task from the second complete cycle then runs, using the 24-hour forecast from that cycle and the 30-hour forecast from the previous cycle, creating the final observation sensitivity - osense - file. This is placed in the osense directory in COMROT. The process is repeated for the following cycles for the length of the experiment.
 
-One result of this process is that the EFSOI-specific data, stored in `efsoigdas` directories with a structure similar to that of `enkfgdas` directories, has to be kept on disk for a longer time than the other data files, and can eat up space. Likewise the osense files are several hundred MB for each cycle. These osense files can be analyzed with scripts in `sorc/gsi.fd/util/EFSOI_Utilities/scripts`.
+One result of this process is that the EFSOI-specific data, stored in `efsoigdas` directories with a structure similar to that of `enkfgdas` directories, has to be kept on disk for a longer time than the other data files, and can eat up space. Likewise the osense files are several hundred MB for each cycle. These osense files can be analyzed with scripts in `sorc/gsi_utils.fd/src/EFSOI_Utilities/scripts`.
 
 
 
