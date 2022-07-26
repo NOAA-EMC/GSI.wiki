@@ -1,8 +1,8 @@
 # Current Status
 
-_last edited July 20, 2022_
+_last edited July 26, 2022_
 
-The EFSOI code and scripts are merged with the GSI-utils develop branch, and have a preliminary approval to be merged with the global-workflow development branch. As of this writing, the rewriting of workflow scripts in global-workflow require the re-addition of the EFSOI-aware portions, and that is currently being worked on.
+The EFSOI code is merged with the GSI-utils develop branch and the scripts and j-jobs in the global-workflow develop branch, and most of the rest of the necessary files preliminary approval to be merged with the global-workflow development branch. As of this writing, EFSOI can be run on Orion using the development fork that has been merged with global-workflow develop from July 22, 2022 (ffcd5b), and the GSI-utils develop from July 19 (322cc7b).
 
 # Quick Start
 
