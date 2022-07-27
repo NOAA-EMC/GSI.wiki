@@ -16,7 +16,7 @@ To set up the current global-workflow repository with the latest EFSOI developme
 
 `cd global-workflow/`
 
-`git checkout feature/EFSOI`
+`git checkout 92a4489`
 
 and then checkout, build, and link global-workflow as usual.
 
