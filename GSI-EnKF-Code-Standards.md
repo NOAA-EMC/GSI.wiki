@@ -1,4 +1,4 @@
-Before any changes will be merged from a branch back into the trunk, the following coding standards MUST be met.
+Before any changes will be merged from a branch back into develop, the following coding standards MUST be met.
 
 ## Constants:
 
