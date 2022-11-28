@@ -1,6 +1,6 @@
 ## How to make changes to the GSI code.
 
-This document outlines the process required to make changes to the NOAA-EMC/GSI develop.  T
+This document outlines the process required to make changes to the NOAA-EMC/GSI develop.  Please refer to [GSI Code Management Policy](https://github.com/NOAA-EMC/GSI/wiki/GSI---Code-Management-Policy) for a higher level discussion.
 
 ### Step 1: Create a ticket
 Once a new task has been identified, go to https://github.com/NOAA-EMC/GSI/issues and open a new issue.
@@ -15,16 +15,16 @@ As you work on the issue the authoritative NOAA-EMC/GSI develop will likely chan
 Changes committed to the forked branch need to follow [GSI Code Standards](https://github.com/NOAA-EMC/GSI/wiki/GSI-Code-Standards).
 
 ### Step 3: Test your changes
-Before a pull request (PR) is opened the changes need to be tested.  All changes have to be tested, at minimum, with the regression scripts which are found in the regression/ directory of your branch. The regression test results should be documented in issue.
+Before a pull request (PR) is opened the changes need to be tested.  All changes have to be tested at minimum with the standard suite of [regression tests](https://github.com/NOAA-EMC/GSI/wiki/GSI-ctests-(regression-tests)). Regression test results must be documented in issue.
 
 If the results from the new branch are not bit identical with the authoritative NOAA-EMC/GSI develop, reasons for the differences must be documented and the differences confirmed to be acceptable.  Confirmation of acceptability may require additional tests and documentation.   
 
 ### Step 4: Review
-Open a new [PR](https://github.com/NOAA-EMC/GSI/pulls) to request review and, pending approval, merger of your changes into NOAA-EMC/GSI develop.  Please identity the associated issue in the PR.  This should be done both in the text of the PR as well as linking the issue via the Development setting on the right hand side of the PR.
+Open a new [Pull Request](https://github.com/NOAA-EMC/GSI/pulls), PR, to request review and, pending approval, merger of your changes into NOAA-EMC/GSI develop.  Please identity the associated issue in the PR.  This should be done both in the text of the PR as well as linking the issue via the Development setting on the right hand side of the PR.
 
 Reviewers are assigned on the right hand side of the PR.  As a courtesy please ask a potential reviewer if (s)he is available to review your issue before assigning them.
 
 The reviewer’s job is to look at the changes that were made to the branch to ensure the code does what is expected and that the coding standards are adhered to.  The reviewer should also ensure that all required tests have been done and documented.   If the reviewer has any questions or requires further tests these comments are made in the review.   The developer responds.  The reviewer examines updates in response to review comments.  This interaction continues until reviewer and develop agree upon the changes.  All merge requests require the approval of at least one reviewer.
 
 ### Step 5: Merger into authoritative NOAA-EMC/GSI repository
-Once a PR is reviewed it enters the queue of approved PRs.   PRs are processed based on receipt and priority.   Receipt simply means that older approved PRs are processed before newer approved PRs.   Some PRs contain high priority development which must be merged into NOAA-EMC/GSI to support implementation.   Such PRs will be acted upon in a manner consistent with their priority.
+Once a PR is reviewed it enters the queue of approved PRs.   PRs are processed based on receipt and priority.   Receipt simply means that older approved PRs are processed before newer approved PRs.   Some PRs contain high priority development which must be merged into NOAA-EMC/GSI to support implementations.   Such PRs will be acted upon in a manner consistent with their priority.
