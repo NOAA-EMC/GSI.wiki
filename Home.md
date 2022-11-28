@@ -2,7 +2,7 @@ Welcome to the GSI wiki!
 
 Below is a table of contents for information provided on this wiki
 * [Home](https://github.com/NOAA-EMC/GSI/wiki) - this page
-* [GSI User Information](https://github.com/NOAA-EMC/GSI/wiki/GSI-GitHub-General-User-Information)
+* [GSI User Information](https://github.com/NOAA-EMC/GSI/wiki/GSI-User-Information)
 * [GSI Code Management Policy](https://github.com/NOAA-EMC/GSI/wiki/Code-Management-Policy)
 * [GSI Code Standards](https://github.com/NOAA-EMC/GSI/wiki/GSI-EnKF-Code-Standards)
 * [GSI Ctests (regression tests)](https://github.com/NOAA-EMC/GSI/wiki/Running-the-regression-tests-with-ctest)
