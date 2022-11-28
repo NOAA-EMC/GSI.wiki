@@ -13,3 +13,5 @@ The basic steps are as follows:
 Generally speaking, PRs will be handled in the order they are received. Prioritization may be necessary to facilitate required changes for operational implementations. Decisions on priorities and other disputes will be handled by the group of Handling Reviewers. 
 
 Developers are encouraged to submit smaller and more frequent updates (PRs) to make the reviews easier. PRs may be rejected at the discretion of the Handling Reviewer for reasons including but not limited to size/scope being too large or changes that do not follow current conventions.
+
+See [GSI how to make changes](https://github.com/NOAA-EMC/GSI/wiki/GSI-how-to-make-changes) for additional information.
