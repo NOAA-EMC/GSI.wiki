@@ -1,5 +1,3 @@
-## Code Management Policy
-
 This document updates the standards and procedures for managing changes to the authoritative NOAA-EMC/GSI repository.
 
 The basic steps are as follows:
