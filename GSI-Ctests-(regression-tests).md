@@ -1,11 +1,11 @@
 To use ctest to run the regression tests:
 
 1. Build and install the head of the branch into which you want to merge.  This is usually [NOAA-EMC/GSI develop]:
-* git clone https://github.com/NOAA-EMC/GSI.git
-* rename directory GSI to develop
-* compile the code:
- ** cd develop/ush
- ** ./build.sh
+> * git clone https://github.com/NOAA-EMC/GSI.git
+> * rename directory GSI to develop
+> * compile the code:
+>  * cd develop/ush
+>  * ./build.sh
  This is the _control_ for the regression tests.
 2. Build and install the head of the branch containing your changes.  This is the _update_ for the regression tests.
 3. cd into `build` in the working copy of the branch containing your changes.  `ctest -N` lists all available ctests.  Currently 13 tests are available.  To launch only the global tests, execute `ctest -R global`.  To concurrently launch multiple tests , execute `ctest -j X` where `X` is the number of tests to concurrently run.  Note that tests on Hera and Orion use the debug queue.  The debug queue has a limit of two concurrent jobs per user.   If you wish to concurrently run more than 2 jobs on Hera or Orion, set `queue` in `regression_var.sh` to batch.  
