@@ -9,12 +9,13 @@ This is usually [NOAA-EMC/GSI develop], the head of the branch into which you wa
 ### 2. Build and install the head of the branch containing your changes.  
 This is the _update_ for the regression tests. The main GSI directory should parallel with control directory _develop_.
 
-### 3. Run regression tests
-set `queue` in `regression_var.sh` to batch.  
+### 3. Run regression tests  
 cd into `build` in the working copy of the branch containing your changes and use the following ctest command to run the cases. 
 *  `ctest -N` lists all available ctests.  Currently 9 tests are available.  
 * To launch only the global tests, execute `ctest -R global`.  
 * To concurrently launch multiple tests , execute `ctest -j X` where `X` is the number of tests to concurrently run.  
+
+If not run under EMC account, need to set `queue` in `regression_var.sh`:
 
 ### 4. check results:
 Each ctest consists of four runs for the indicated configuration
@@ -23,8 +24,8 @@ Each ctest consists of four runs for the indicated configuration
 3. high mpi task & thread count for _control_
 4. low mpi task & thread count for _control_
 
-`Failed` or `Passed` will be echoed to the screen as ctests complete.   Once all ctests complete a summary report for each test will be written to the path specified by variable `noscrub` in `regression/regression_var.sh`
+`Failed` or `Passed` will be echoed to the screen as ctests complete.   
+Once all ctests complete a summary report for each test will be written to the path specified by variable `noscrub` in `regression/regression_var.sh`
 
 **NOTES:**  
-* At present NOAA-EMC/GSI global regression tests are only available on _Hera, Orion, and WCOSS2_.   Regional regression tests are only available on _Hera_.
-* Regional regression tests are under review and will be updated at a later dat
+* At present NOAA-EMC/GSI regression tests are only available on _Hera, Orion, and WCOSS2_.
