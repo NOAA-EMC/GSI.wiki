@@ -27,7 +27,18 @@ Each ctest consists of four runs for the indicated configuration
 3. high mpi task & thread count for _control_
 4. low mpi task & thread count for _control_
 
-`Failed` or `Passed` will be echoed to the screen as ctests complete.   
+`Failed` or `Passed` will be echoed to the screen as ctests complete. For example:
+
+`[Ming.Hu@hfe04 build]$ ctest -R rrfs_3denvar_glbens`
+`Test project /scratch1/BMC/wrfruc/mhu/code/gsi/test3/GSI/build`
+    `Start 7: rrfs_3denvar_glbens`
+`1/1 Test #7: rrfs_3denvar_glbens ..............   Passed  546.88 sec`
+
+`100% tests passed, 0 tests failed out of 1`
+
+`Total Test time (real) = 546.89 sec`
+
+
 Once all ctests complete a summary report for each test will be written to the path specified by variable `noscrub` in `regression/regression_var.sh`
 
 **NOTES:**  
