@@ -10,8 +10,13 @@ This is usually [NOAA-EMC/GSI develop], the head of the branch into which you wa
 This is the _update_ for the regression tests. The main GSI directory should parallel with control directory _develop_.
 
 ### 3. Run regression tests
-cd into `build` in the working copy of the branch containing your changes.  `ctest -N` lists all available ctests.  Currently 13 tests are available.  To launch only the global tests, execute `ctest -R global`.  To concurrently launch multiple tests , execute `ctest -j X` where `X` is the number of tests to concurrently run.  Note that tests on Hera and Orion use the debug queue.  The debug queue has a limit of two concurrent jobs per user.   If you wish to concurrently run more than 2 jobs on Hera or Orion, set `queue` in `regression_var.sh` to batch.  
+set `queue` in `regression_var.sh` to batch.  
+cd into `build` in the working copy of the branch containing your changes and use the following ctest command to run the cases. 
+*  `ctest -N` lists all available ctests.  Currently 9 tests are available.  
+* To launch only the global tests, execute `ctest -R global`.  
+* To concurrently launch multiple tests , execute `ctest -j X` where `X` is the number of tests to concurrently run.  
 
+### 4. check results:
 Each ctest consists of four runs for the indicated configuration
 1. high mpi task & thread count for _update_
 2. low mpi task & thread count for _update_
