@@ -1,11 +1,11 @@
-To use ctest to run the regression tests:
+# To use ctest to run the regression tests:
 
-1. Build and install the head of the branch into which you want to merge.  This is usually [NOAA-EMC/GSI develop]:
+1. ## Build and install _control_ for the regression tests.   This is usually [NOAA-EMC/GSI develop], the head of the branch into which you want to merge:
 > * git clone https://github.com/NOAA-EMC/GSI.git
 > * rename directory GSI to develop
 > * compile the code: cd develop/ush and run ./build.sh
  
-This is the _control_ for the regression tests.
+
 
 2. Build and install the head of the branch containing your changes.  This is the _update_ for the regression tests.
 
