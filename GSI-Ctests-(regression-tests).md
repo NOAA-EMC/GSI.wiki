@@ -30,7 +30,9 @@ Each ctest consists of four runs for the indicated configuration
 `Failed` or `Passed` will be echoed to the screen as ctests complete. For example:
 
 `ctest -R rrfs_3denvar_glbens`
+
 `Test project /scratch1/BMC/wrfruc/mhu/code/gsi/test3/GSI/build`
+
     `Start 7: rrfs_3denvar_glbens`
 `1/1 Test #7: rrfs_3denvar_glbens ..............   Passed  546.88 sec`
 
