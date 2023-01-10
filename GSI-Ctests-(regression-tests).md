@@ -15,7 +15,10 @@ cd into `build` in the working copy of the branch containing your changes and us
 * To launch only the global tests, execute `ctest -R global`.  
 * To concurrently launch multiple tests , execute `ctest -j X` where `X` is the number of tests to concurrently run.  
 
-If not run under EMC account, need to set `queue` in `regression_var.sh`:
+If not run under EMC account, need to set following three parameters in the head of `regression/regression_var.sh`:
+* ptmp="Space to run regression cases"
+* group="Your Group"
+* accnt="Your Account"
 
 ### 4. check results:
 Each ctest consists of four runs for the indicated configuration
