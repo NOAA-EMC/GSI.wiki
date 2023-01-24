@@ -2,12 +2,12 @@
 
 ### 1.  Build and install _control_ for the regression tests.   
 This is usually [NOAA-EMC/GSI develop], the head of the branch into which you want to merge:
-> * git clone https://github.com/NOAA-EMC/GSI.git
+> * git clone --recursive https://github.com/NOAA-EMC/GSI.git
 > * rename directory GSI to develop
 > * compile the code: cd develop/ush and run ./build.sh
  
 ### 2. Build and install the head of the branch containing your changes.  
-This is the _update_ for the regression tests. The main GSI directory should parallel with control directory _develop_.
+This is the _update_ for the regression tests. Please remember to include `--recursive` when you clone your fork containing the branch with your changes.  The main GSI directory should parallel with control directory _develop_.
 
 ### 3. Run regression tests  
 cd into `build` in the working copy of the branch containing your changes and use the following ctest command to run the cases. 
