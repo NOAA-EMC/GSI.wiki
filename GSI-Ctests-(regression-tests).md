@@ -7,7 +7,9 @@ This is usually [NOAA-EMC/GSI develop], the head of the branch into which you wa
 > * compile the code: cd develop/ush and run ./build.sh
  
 ### 2. Build and install the head of the branch containing your changes.  
-This is the _update_ for the regression tests. Please remember to include `--recursive` when you clone your fork containing the branch with your changes.  The main GSI directory should parallel with control directory _develop_.
+This is the _update_ for the regression tests. Please remember to include `--recursive` when you clone your fork containing the branch with your changes.  
+
+**Your branch with your changes should be installed at the same directory level as your control.**   For example, if you install the branch with your changes in `$DIR_ROOT`, the control `gsi.x` and `enkf.x` need to be in `$DIR_ROOT../develop/install/bin`.    Script `ush/build.sh` sets `CONTROLPATH="$DIR_ROOT/../develop/install/bin"`.  If your control `gsi.x` and `enkf.x` are in a different location, set `CONTROLPATH` to the appropriate path in `ush/build.sh`.    
 
 ### 3. Run regression tests  
 cd into `build` in the working copy of the branch containing your changes and use the following ctest command to run the cases. 
