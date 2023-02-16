@@ -22,7 +22,7 @@ If the results from the new branch are not bit identical with the authoritative 
 ### Step 4: Open a github pull request
 Open a new [Pull Request](https://github.com/NOAA-EMC/GSI/pulls)to request review and, pending approval, merger of your changes into NOAA-EMC/GSI develop.  Please identity the associated issue in the PR.  This should be done both in the text of the PR as well as linking the issue via the Development setting on the right hand side of the PR.
 
-At least two reviewers must be assigned to each PR.   As a courtesy please ask a potential reviewer if (s)he is available to review your issue before assigning them.
+At least two reviewers must be assigned to each PR.   As a courtesy please ask a potential reviewer if (s)he is available to review your issue before assigning them.  If you are unable to assign peer reviewers to your PR, please pass the github usernames of your peer reviewers to the _Handling reviewer_ for your PR.
 
 The reviewer’s job is to look at the changes that were made to the branch to ensure the code does what is expected and that the coding standards are adhered to.  The reviewer should also ensure that all required tests have been done and documented.   If the reviewer has any questions or requires further tests these comments are made in the review.   The developer responds.  The reviewer examines updates in response to review comments.  This interaction continues until reviewer and develop agree upon the changes.  All merge requests require the approval of at least two reviewers.
 
