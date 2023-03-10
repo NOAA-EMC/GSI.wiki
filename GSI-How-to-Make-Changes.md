@@ -15,7 +15,7 @@ As you work on the issue the authoritative NOAA-EMC/GSI develop will likely chan
 Changes committed to the forked branch need to follow [GSI Code Standards](https://github.com/NOAA-EMC/GSI/wiki/GSI-Code-Standards).
 
 ### Step 3: Test your changes
-Before a pull request (PR) is opened the changes need to be tested.  All changes have to be tested using the standard suite of [regression tests](https://github.com/NOAA-EMC/GSI/wiki/GSI-ctests-(regression-tests)). Regression test results must be documented in issue.
+Before a pull request (PR) is opened the changes need to be tested.  All changes have to be tested using the standard suite of [regression tests](https://github.com/NOAA-EMC/GSI/wiki/GSI-ctests-(regression-tests)). Regression test results must be documented in the issue.
 
 If the results from the new branch are not bit identical with the authoritative NOAA-EMC/GSI develop, reasons for the differences must be documented and the differences confirmed to be acceptable.  Confirmation of acceptability may require additional tests and documentation.   
 
@@ -24,10 +24,10 @@ Open a new [Pull Request](https://github.com/NOAA-EMC/GSI/pulls)to request revie
 
 At least two reviewers must be assigned to each PR.   As a courtesy please ask a potential reviewer if (s)he is available to review your issue before assigning them.  If you are unable to assign peer reviewers to your PR, please pass the github usernames of your peer reviewers to the _Handling reviewer_ for your PR.
 
-The reviewer’s job is to look at the changes that were made to the branch to ensure the code does what is expected and that the coding standards are adhered to.  The reviewer should also ensure that all required tests have been done and documented.   If the reviewer has any questions or requires further tests these comments are made in the review.   The developer responds.  The reviewer examines updates in response to review comments.  This interaction continues until reviewer and develop agree upon the changes.  All merge requests require the approval of at least two reviewers.
+The reviewer’s job is to look at the changes that were made to the branch to ensure the code does what is expected and that the coding standards are adhered to.  The reviewer should also ensure that all required tests have been done and results documented.   If the reviewer has any questions or requires further tests these comments are made in the review.   The developer responds.  The reviewer examines updates in response to review comments.  This interaction continues until reviewer and develop agree upon the changes.  All merge requests require the approval of at least two reviewers.  If changes are committed to the branch as a result of the review process, the regression tests should be rerun. 
 
 A _Handling Reviewer_ will self assign her/himself to the PR.   The Handling Reviewer will ensure the above steps have been followed and documented in the originating issue or PR.   The Handling Reviewer may request additional documentation or changes to the PR.  A PR may be rejected at the discretion of the Handling Reviewer for reasons including but not limited to size/scope being too large or changes that do not follow current conventions.
 
 
 ### Step 5: Merger into authoritative NOAA-EMC/GSI repository
-Once a PR is reviewed it enters the queue of approved pull requests.  PRs are processed based on receipt and priority.   Receipt simply means that older approved PRs are processed before newer approved PRs.   Some PRs contain high priority development which must be merged into NOAA-EMC/GSI to support implementations.   Such PRs will be acted upon in a manner consistent with their priority.
+Once a PR is reviewed it enters the queue of approved pull requests.  PRs are processed based on receipt and priority.   Receipt simply means that older approved PRs are usually processed before newer approved PRs.   Some PRs contain high priority development which must be merged into NOAA-EMC/GSI to support implementations.   Such PRs will be acted upon in a manner consistent with their priority.
