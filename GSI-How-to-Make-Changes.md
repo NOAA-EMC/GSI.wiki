@@ -20,7 +20,7 @@ Before a pull request (PR) is opened the changes need to be tested.  All changes
 If the results from the new branch are not bit identical with the authoritative NOAA-EMC/GSI develop, reasons for the differences must be documented and the differences confirmed to be acceptable.  Confirmation of acceptability may require additional tests and documentation.   
 
 ### Step 4: Open a github pull request
-Open a new [Pull Request](https://github.com/NOAA-EMC/GSI/pulls)to request review and, pending approval, merger of your changes into NOAA-EMC/GSI develop.  Please identity the associated issue in the PR.  This should be done both in the text of the PR as well as linking the issue via the Development setting on the right hand side of the PR.
+Open a new [Pull Request](https://github.com/NOAA-EMC/GSI/pulls) to request review and, pending approval, merger of your changes into NOAA-EMC/GSI develop.  Please identity the associated issue in the PR.  This should be done both in the text of the PR as well as linking the issue via the Development setting on the right hand side of the PR.
 
 At least two reviewers must be assigned to each PR.   As a courtesy please ask a potential reviewer if (s)he is available to review your issue before assigning them.  If you are unable to assign peer reviewers to your PR, please pass the github usernames of your peer reviewers to the _Handling reviewer_ for your PR.
 
