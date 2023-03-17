@@ -18,9 +18,10 @@ See [GSI how to make changes](https://github.com/NOAA-EMC/GSI/wiki/GSI-how-to-ma
 
 
 ### The handling team responsibilities
- Once the two peer reviewers approve a PR, the handling team will do the following:
-1. ensures all PR steps have been followed
-1. performs a quick review of the changes
-1. approves the PR once satisfied with the changes
-1. informs the rest of the handling review team that the PR is ready to merge & invites feedback
-1. assuming no objections, the handling reviewer merges the PR into develop
+Once the two peer reviewers approve a PR, the handling team member assigned to the PR will do the following:
+1. ensure all PR steps have been followed
+1. perform a quick review of the changes
+1. approve the PR once satisfied with the changes
+1. inform the rest of the handling review team that the PR is ready to merge & invite feedback
+1. assuming no objections from the team, the handling reviewer merges the PR into develop
+1. ensure all associated issues are closed
