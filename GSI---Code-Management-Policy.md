@@ -17,7 +17,7 @@ Developers are encouraged to submit smaller and more frequent updates (PRs) to m
 See [GSI how to make changes](https://github.com/NOAA-EMC/GSI/wiki/GSI-how-to-make-changes) for additional information.
 
 
-The handling team responsibilities
+### The handling team responsibilities
  Once the two peer reviewers approve a PR, the handling team will do the following:
 1. ensures all PR steps have been followed
 1. performs a quick review of the changes
