@@ -15,3 +15,12 @@ Generally speaking, PRs will be handled in the order they are received. Prioriti
 Developers are encouraged to submit smaller and more frequent updates (PRs) to make the reviews easier. PRs may be rejected at the discretion of the Handling Reviewer for reasons including but not limited to size/scope being too large or changes that do not follow current conventions.
 
 See [GSI how to make changes](https://github.com/NOAA-EMC/GSI/wiki/GSI-how-to-make-changes) for additional information.
+
+
+The handling team responsibilities
+ Once the two peer reviewers approve a PR, the handling team will do the following:
+1. ensures all PR steps have been followed
+1. performs a quick review of the changes
+1. approves the PR once satisfied with the changes
+1. informs the rest of the handling review team that the PR is ready to merge & invites feedback
+1. assuming no objections, the handling reviewer merges the PR into develop
