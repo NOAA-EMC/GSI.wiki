@@ -10,9 +10,9 @@ This document updates the standards and procedures for managing changes to the a
     4. Code updates need to follow established coding standards – this includes GSI coding standards as well as those for transition to operations (see [GSI Code Standards](https://github.com/NOAA-EMC/GSI/wiki/GSI---Code-Standards)).
     5. Once two reviewers approve the PR, the automated GCC/Intel build checks pass successfully on GitHub Actions, and the Handling Reviewer agrees, the PR will scheduled for merger into develop. Notification will be sent out via updates to the PR.
 
-Generally speaking, PRs will be handled in the order they are received. Prioritization may be necessary to facilitate required changes for operational implementations. Decisions on priorities and other disputes will be handled by the group of Handling Reviewers. 
+Developers are encouraged to submit smaller PRs.  This facilitates easier reviews and allows for more agile development.  _**NOAA-EMC/GSI PRs are limited to six weeks from start (PR opened) to finish (PR merged)**_.  PRs opened longer than six weeks will be closed and returned to the originating develop.  
 
-Developers are encouraged to submit smaller and more frequent updates (PRs) to make the reviews easier. PRs may be rejected at the discretion of the Handling Reviewer for reasons including but not limited to size/scope being too large or changes that do not follow current conventions.
+Generally speaking, PRs will be handled in the order they are received. Prioritization may be necessary to facilitate required changes for operational implementations. Decisions on priorities and other disputes will be handled by the group of Handling Reviewers.   PRs may be rejected at the discretion of the Handling Reviewer for reasons including but not limited to size/scope being too large or changes that do not follow current conventions.
 
 See [GSI how to make changes](https://github.com/NOAA-EMC/GSI/wiki/GSI-how-to-make-changes) for additional information.
 
