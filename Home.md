@@ -11,7 +11,6 @@ Below is a table of contents for information provided on this wiki
 * [Using EFSOI with GDAS](https://github.com/NOAA-EMC/GSI/wiki/Using-EFSOI-with-GDAS)
 
 ## **NOTE:**  
-The Unified Forecast System (UFS) will use the Joint Effort for Data assimilation Integration (JEDI) for its DA infrastructure. 
-JEDI components, as they mature, will incrementally replace operational GSI-based components.  
+The Unified Forecast System (UFS) will use the Joint Effort for Data assimilation Integration (JEDI) for its DA infrastructure.  JEDI components, as they mature, will incrementally replace operational GSI-based components.  
 
-Given this, the focus of the [NOAA-EMC/GSI repository](https://github.com/NOAA-EMC/GSI) has shifted to operational support during this transition.  DA development has shifted to JEDI based applications.
+Given this, the focus of the [NOAA-EMC/GSI repository](https://github.com/NOAA-EMC/GSI) has shifted to operational support during this transition.  NOAA-EMC/GSI only supports current and planned operational NWS realizations of the GSI. Changes to NOAA-EMC/GSI must have a clear path to implementation with agreement from operational GSI application leads. 
