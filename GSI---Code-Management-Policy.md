@@ -1,4 +1,4 @@
-NOAA-EMC/GSI supports current and planned NWS operational realizations of the GSI.  Changes to NOAA-EMC/GSI must have a clear path to implementation with agreement from operational GSI application leads.  This page documents the standards and procedures for managing operational changes to the authoritative NOAA-EMC/GSI repository.
+NOAA-EMC/GSI supports current and planned operational NWS realizations of the GSI.  Changes to NOAA-EMC/GSI must have a clear path to implementation with agreement from operational GSI application leads.  This page documents the standards and procedures for managing operational changes to the authoritative NOAA-EMC/GSI repository.
 
 ### The basic steps to contribute the code
 1. Create a GitHub issue associated with the development. Document development in the github issue (see 3i below).  Basic information about forking and cloning is available via the [NOAA-EMC/GSI github wiki](https://github.com/NOAA-EMC/GSI/wiki).
