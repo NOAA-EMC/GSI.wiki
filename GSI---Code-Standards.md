@@ -17,6 +17,7 @@ Before any changes will be merged from a branch back into develop, the following
 * All module declarations must explicitly specify which module components (variables or routines) are used within the given routine (e.g., use constants, only: zero, one, two)
 * All integer and real variables must be typed using type definitions in the kinds module (kinds.f90)
 * The INTENT attribute must be specified for all arguments passed into and out of procedures (subroutines and functions) 
+* Unused variables must be removed from the code.   Unused variables trigger compiler warnings.   NCO requires codes to compile without compiler warnings.
 
 ## Allocated Arrays:
 
@@ -37,6 +38,7 @@ Before any changes will be merged from a branch back into develop, the following
 * Use if(logic_variable)then, not if(logical_variable ==.true.)then
 * If using integers as logicals, explicitly state (e.g., if(icw4crtm /= 0)then)
 * Ensure character lengths match what is explicitly declared 
+* Unused code should be removed.  Doing so improves code readability.  Since the code is version controlled, removed code can be recovered, if needed, from a previous hash.
 
 ## Modules:
 
@@ -58,5 +60,5 @@ Before any changes will be merged from a branch back into develop, the following
 ## NCO coding standards and requirements
 Please refer to [Implementation Standards](https://www.nco.ncep.noaa.gov/idsb/implementation_standards/) for the most recent standards and requirement document from NCO.
 
- * NCO requests that all goto (go to) statements be removed from operational Fortran codes.
+ * NCO requires that all goto (go to) statements be removed from operational Fortran codes.
 
