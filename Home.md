@@ -6,7 +6,7 @@ Below is a table of contents for information provided on this wiki
 * [GSI Code Management Policy](https://github.com/NOAA-EMC/GSI/wiki/GSI---Code-Management-Policy)
 * [GSI Code Standards](https://github.com/NOAA-EMC/GSI/wiki/GSI---Code-Standards)
 * [GSI Ctests (regression tests)](https://github.com/NOAA-EMC/GSI/wiki/GSI-Ctests-(regression-tests))
-* [GSI How to make changes to the GSI code](https://github.com/NOAA-EMC/GSI/wiki/GSI-How-to-Make-Changes)
+* [GSI: How to make changes to the GSI code](https://github.com/NOAA-EMC/GSI/wiki/GSI-How-to-Make-Changes)
 * [GSI Minimization Code](https://github.com/NOAA-EMC/GSI/wiki/GSI-Minimization-Code)
 * [Using EFSOI with GDAS](https://github.com/NOAA-EMC/GSI/wiki/Using-EFSOI-with-GDAS)
 
