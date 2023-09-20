@@ -1,10 +1,11 @@
 Before any changes will be merged from a branch back into develop, the following coding standards MUST be met.
 
-## Constants:
+## Constants & Conversions:
 
 * Use globally defined constants from the constants module (constants.f90)
 * Explicitly specify precision of local numeric constants (e.g., use 10.0_r_kind instead of 10.0) 
 * You are no longer required to use _i_kind on integers.
+* When converting between variable types, use fortran intrinsic functions.  For example, `vars_r_single = real(vard_r_double,r_single)`
 
 ## OMP Directives:
 
