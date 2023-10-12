@@ -79,4 +79,6 @@ For EnKF regression test
 
 6. Add run script for this new case, for example `rrfs_3denvar_glbens.sh`. The run scripts need information from item 3 and 5.
 
+7. May also need to add code to decide how to compare the results in `regression_test.sh`, for example `rrfs`
+
 
