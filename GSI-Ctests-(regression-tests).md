@@ -55,16 +55,17 @@ Once all ctests complete a summary report for each test will be written to the p
 
 For GSI regression test:
 
-``list(APPEND GSI_REG_TEST_NAMES``
-  ``global_3dvar global_4dvar global_4denvar``
-  ``hwrf_nmm_d2 hwrf_nmm_d3 rtma``
-  ``rrfs_3denvar_glbens netcdf_fv3_regional``
-``)``
+list(APPEND GSI_REG_TEST_NAMES
+  global_3dvar global_4dvar global_4denvar
+  hwrf_nmm_d2 hwrf_nmm_d3 rtma
+  rrfs_3denvar_glbens netcdf_fv3_regional
+)
 
 For EnKF regression test
-`list(APPEND ENKF_REG_TEST_NAMES`
-  `global_enkf`
-`)`
+
+list(APPEND ENKF_REG_TEST_NAMES
+  global_enkf
+)
 
 
 
