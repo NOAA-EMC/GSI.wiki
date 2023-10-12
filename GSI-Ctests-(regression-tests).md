@@ -63,9 +63,9 @@ For GSI regression test:
 
 For EnKF regression test
 
-_    list(APPEND ENKF_REG_TEST_NAMES_
-      _global_enkf_
-    _)_
+`    list(APPEND ENKF_REG_TEST_NAMES`
+      `global_enkf`
+    `)`
 
 
 
