@@ -47,3 +47,22 @@ Once all ctests complete a summary report for each test will be written to the p
 
 **NOTES:**  
 * At present NOAA-EMC/GSI regression tests are only available on _Hera, Orion, and WCOSS2_.
+
+
+## How to add a case to ctest
+
+1. CMakeLists.txt
+
+
+
+2. multi_regression.sh
+
+3. regression_namelists.sh and regression_namelists_db.sh
+
+4. regression_param.sh
+
+5. regression_var.sh
+
+6. Add run script for this new case, for example `rrfs_3denvar_glbens.sh`
+
+
