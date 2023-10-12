@@ -69,14 +69,14 @@ For EnKF regression test
 
 
 
-2. multi_regression.sh
+2. Add new case name to list `regtests_all` and `regtests_debug` in `multi_regression.sh` 
 
-3. regression_namelists.sh and regression_namelists_db.sh
+3. Add namelist of the new case to `regression_namelists.sh` and `regression_namelists_db.sh`
 
-4. regression_param.sh
+4. Add a section to setup compute resources with case in `regression_param.sh`, for example `rrfs_3denvar_glbens`
 
-5. regression_var.sh
+5. Add case data information in `regression_var.sh`, for example `rrfs_3denvar_glbens`
 
-6. Add run script for this new case, for example `rrfs_3denvar_glbens.sh`
+6. Add run script for this new case, for example `rrfs_3denvar_glbens.sh`. The run scripts need information from item 3 and 5.
 
 
