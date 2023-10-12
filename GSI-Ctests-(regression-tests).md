@@ -52,7 +52,7 @@ Once all ctests complete a summary report for each test will be written to the p
 ## How to add a case to ctest
 
 ### Add new case name
-Add new case name to the case list section in `CMakeLists.txt`:
+1) Add new case name to the case list section in `CMakeLists.txt`:
 
 For GSI regression test:
 
@@ -70,16 +70,22 @@ For EnKF regression test
 
 
 
-Add new case name to list `regtests_all` and `regtests_debug` in `multi_regression.sh` 
+2) Add new case name to list `regtests_all` and `regtests_debug` in `multi_regression.sh` 
 
-3. Add namelist of the new case to `regression_namelists.sh` and `regression_namelists_db.sh`
+### Add namelist
 
-4. Add a section to setup compute resources with case in `regression_param.sh`, for example `rrfs_3denvar_glbens`
+ Add namelist of the new case to `regression_namelists.sh` and `regression_namelists_db.sh`
 
-5. Add case data information in `regression_var.sh`, for example `rrfs_3denvar_glbens`
+### Setup compute resources
+Add a section to setup compute resources with case in `regression_param.sh`, for example `rrfs_3denvar_glbens`
 
-6. Add run script for this new case, for example `rrfs_3denvar_glbens.sh`. The run scripts need information from item 3 and 5.
+### Add case data
+ Add case data information in `regression_var.sh`, for example `rrfs_3denvar_glbens`
 
-7. May also need to add code to decide how to compare the results in `regression_test.sh`, for example `rrfs`
+### Add run script
+Add run script for this new case, for example `rrfs_3denvar_glbens.sh`. The run scripts need to use information from pervious setups.
+
+### verification
+ May also need to add code to decide how to compare the results in `regression_test.sh`, for example `rrfs`
 
 
