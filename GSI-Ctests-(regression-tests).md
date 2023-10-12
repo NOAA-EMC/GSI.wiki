@@ -53,17 +53,19 @@ Once all ctests complete a summary report for each test will be written to the p
 
 1. Add new case name to the case list section in `CMakeLists.txt`:
 
-`# GSI regression test names`
-`list(APPEND GSI_REG_TEST_NAMES`
-  `global_3dvar global_4dvar global_4denvar`
-  `hwrf_nmm_d2 hwrf_nmm_d3 rtma`
-  `rrfs_3denvar_glbens netcdf_fv3_regional`
-`)`
+`
+# GSI regression test names
+list(APPEND GSI_REG_TEST_NAMES
+  global_3dvar global_4dvar global_4denvar
+  hwrf_nmm_d2 hwrf_nmm_d3 rtma
+  rrfs_3denvar_glbens netcdf_fv3_regional
+)
 
-`# EnKF regression test names`
-`list(APPEND ENKF_REG_TEST_NAMES`
-  `global_enkf`
-`)`
+# EnKF regression test names
+list(APPEND ENKF_REG_TEST_NAMES
+  global_enkf
+)
+`
 
 
 
