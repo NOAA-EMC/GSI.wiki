@@ -51,7 +51,8 @@ Once all ctests complete a summary report for each test will be written to the p
 
 ## How to add a case to ctest
 
-1. Add new case name to the case list section in `CMakeLists.txt`:
+### Add new case name
+Add new case name to the case list section in `CMakeLists.txt`:
 
 For GSI regression test:
 
@@ -69,7 +70,7 @@ For EnKF regression test
 
 
 
-2. Add new case name to list `regtests_all` and `regtests_debug` in `multi_regression.sh` 
+Add new case name to list `regtests_all` and `regtests_debug` in `multi_regression.sh` 
 
 3. Add namelist of the new case to `regression_namelists.sh` and `regression_namelists_db.sh`
 
