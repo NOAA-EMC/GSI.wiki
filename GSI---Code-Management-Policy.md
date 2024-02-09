@@ -3,7 +3,7 @@ NOAA-EMC/GSI supports current and planned operational NWS realizations of the GS
 ### The basic steps to contribute the code
 1. Create a GitHub issue associated with the development. Document development in the github issue (see 3i below).  Basic information about forking and cloning is available via the [NOAA-EMC/GSI github wiki](https://github.com/NOAA-EMC/GSI/wiki).
 2. Create and prepare a [Pull Request (PR)](https://github.com/NOAA-EMC/GSI/pulls) for the proposed changes.
-3. Every PR request will need to be assigned & managed by a “_Handling Reviewer_” from a designated pool of authoritative reviewers. The actual reviews will be performed by two peers.
+3. Every PR request will need to be assigned & managed by a “_Handling Reviewer_” from a designated pool of authoritative reviewers. The actual reviews will be performed by two peers.  Please note that those on the _Handling Reviewer_ team can **not** serve a peer reviewers.
     1. All PRs need complete documentation in GitHub Issues.
     2. All PRs need [regression tests](https://github.com/NOAA-EMC/GSI/wiki/GSI-ctests-(regression-tests)) run and documented.
     3. New capabilities should come with new regression tests as part of the PR, else they run the risk of not being maintained correctly in future PRs.
