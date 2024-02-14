@@ -6,7 +6,7 @@ NOAA-EMC/GSI supports current and planned operational NWS realizations of the GS
 3. Every PR request will need to be assigned & managed by a “_Handling Reviewer_” from a designated pool of authoritative reviewers. The actual reviews will be performed by two peers.  **Reviews by members of the Handling Review team do not count as peer reviews.**
     1. All PRs need complete documentation in GitHub Issues.
     2. All PRs need [regression tests](https://github.com/NOAA-EMC/GSI/wiki/GSI-ctests-(regression-tests)) run and documented.
-    3. New capabilities should come with new regression tests as part of the PR, else they run the risk of not being maintained correctly in future PRs.
+    3. New capabilities should come with updates to existing regression tests or new regression tests as part of the PR.  Absent this developers run the risk of having new capabilities broken in future PRs.
     4. Code updates need to follow established coding standards – this includes GSI coding standards as well as those for transition to operations (see [GSI Code Standards](https://github.com/NOAA-EMC/GSI/wiki/GSI---Code-Standards)).
     5. Once two reviewers approve the PR, the automated GCC/Intel build checks pass successfully on GitHub Actions, and the Handling Reviewer agrees, the PR will scheduled for merger into develop. Notification will be sent out via updates to the PR.
 
