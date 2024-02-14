@@ -1,5 +1,11 @@
 Before any changes will be merged from a branch back into develop, the following coding standards MUST be met.
 
+# NCO Code Standards
+Please refer to [Implementation Standards](https://www.nco.ncep.noaa.gov/idsb/implementation_standards/) for the most recent standards and requirement document from NCO.  Since NOAA-EMC/GSI only support current or planned operational implementations, all changes must adhere to NCO Code Standards.
+
+ * NCO requires that all goto (go to) statements be removed from operational Fortran codes.
+
+# GSI Code Standards
 ## Constants & Conversions:
 
 * Use globally defined constants from the constants module (constants.f90)
@@ -57,9 +63,4 @@ Before any changes will be merged from a branch back into develop, the following
 
 * Within gsimod.F90, whenever a new namelist variable is added, please ensure that the new variable is added to the correct namelist option and that it is sufficiently defined and explained.
 * When adding new science to the code, please refrain from using ifdefs. There are a quite a few ifdefs in the code right now and there are projects to reduce the number of these. Adding a new namelist variable and using if/then statements or other methods should be used in these instances. 
-
-## NCO coding standards and requirements
-Please refer to [Implementation Standards](https://www.nco.ncep.noaa.gov/idsb/implementation_standards/) for the most recent standards and requirement document from NCO.
-
- * NCO requires that all goto (go to) statements be removed from operational Fortran codes.
 
