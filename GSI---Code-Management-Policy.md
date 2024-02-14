@@ -14,7 +14,7 @@ Developers are encouraged to submit smaller PRs.  This facilitates easier review
 
 Generally speaking, PRs will be handled in the order they are received. Prioritization may be necessary to facilitate required changes for operational implementations. Decisions on priorities and other disputes will be handled by the group of Handling Reviewers.   PRs may be rejected at the discretion of the Handling Reviewer for reasons including but not limited to size/scope being too large or changes that do not follow current conventions.
 
-See [GSI how to make changes](https://github.com/NOAA-EMC/GSI/wiki/GSI-how-to-make-changes) for additional information.
+See [GSI how to make changes](https://github.com/NOAA-EMC/GSI/wiki/GSI:-How-to-Make-Changes) for additional information.
 
 
 ### The handling team responsibilities
