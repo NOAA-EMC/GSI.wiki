@@ -1,7 +1,7 @@
 NOAA-EMC/GSI supports current and planned operational NWS realizations of the GSI.  Changes to NOAA-EMC/GSI must have a clear path to implementation with agreement from operational GSI application leads.  This page documents the standards and procedures for managing operational changes to the authoritative NOAA-EMC/GSI repository.
 
 ### The basic steps to contribute the code
-1. Create a GitHub issue associated with the development. Document development in the github issue (see 3i below).  Basic information about forking and cloning is available via the [NOAA-EMC/GSI github wiki](https://github.com/NOAA-EMC/GSI/wiki).  _**NOAA-EMC/GSI Issuess are limited to one year from start (Issue opened) to finish (Issue closed)**_.  Issues opened longer than one year will be closed and returned to the developer.
+1. Create a GitHub issue associated with the development. Document development in the github issue (see 3i below).  Basic information about forking and cloning is available via the [NOAA-EMC/GSI github wiki](https://github.com/NOAA-EMC/GSI/wiki).  An issue is considered _**inactive**_ if it has not been updated within the past year. **Inactive open issues will be closed by the Handling Review Team.**
 2. Create and prepare a [Pull Request (PR)](https://github.com/NOAA-EMC/GSI/pulls) for the proposed changes.
 3. Every PR request will need to be assigned & managed by a “_Handling Reviewer_” from a designated pool of authoritative reviewers. The actual reviews will be performed by two peers.  **Reviews by members of the Handling Review team do not count as peer reviews.**
     1. All PRs need complete documentation in GitHub Issues.
