@@ -85,7 +85,7 @@ Add a section to setup compute resources with case in `regression_param.sh`, for
 ### Add run script
 Add run script for this new case, for example `rrfs_3denvar_glbens.sh`. The run scripts need to use information from pervious setups.
 
-### verification
+### Verification
  May also need to add code to decide how to compare the results in `regression_test.sh`, for example `rrfs`
 
 
