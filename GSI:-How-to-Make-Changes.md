@@ -5,7 +5,7 @@ This document outlines the process required to make changes to the NOAA-EMC/GSI 
 ### Step 1: Open a github issue
 Once a new task has been identified, go to https://github.com/NOAA-EMC/GSI/issues and open a new issue.  Fill in the form fields as appropriate.  Assign the issue to yourself or the lead developer for the work outlined in the issue.
 
-An issue is considered _**inactive**_ if it has not been updated within the past year.  **Inactive open issues will be closed by the Handling Review Team.**
+_**An issue is considered inactive if it has not been updated within the past six months. Inactive issues will be closed by the Handling Review Team.**_
 
 ### Step 2: Create a forked branch to contain your changes.
 If the forked git branch associated with the issue does not exist, create it in your fork of NOAA-EMC/GSI.  Add a comment to the issue with a link to this branch.  Include the issue number, _XXX_, as _(#XXX)_ in commits to the branch.   This ensures the issue tracks all changes to the forked branch.
@@ -28,7 +28,7 @@ The reviewer’s job is to look at the changes that were made to the branch to e
 
 A _Handling Reviewer_ will self assign her/himself to the PR.   The Handling Reviewer will ensure the above steps have been followed and documented in the originating issue or PR.   The Handling Reviewer may request additional documentation or changes to the PR.  A PR may be rejected at the discretion of the Handling Reviewer for reasons including but not limited to size/scope being too large or changes that do not follow current conventions.
 
-Developers are encouraged to submit smaller PRs. This facilitates easier reviews and allows for more agile development. **PRs are limited to six weeks from start (PR opened) to finish (PR merged)**. PRs opened longer than six weeks will be closed and returned to the developer.
+Developers are encouraged to submit smaller PRs. This facilitates easier reviews and allows for more agile development. _**A PR is considered inactive if it has not been updated within the past six weeks. Inactive PRs will be closed by the Handling Review Team.**_
 
 ### Step 5: Merger into authoritative NOAA-EMC/GSI repository
 Once a PR is reviewed it enters the queue of approved pull requests.  PRs are processed based on receipt and priority.   Receipt simply means that older approved PRs are usually processed before newer approved PRs.   Some PRs contain high priority development which must be merged into NOAA-EMC/GSI to support implementations.   Such PRs will be acted upon in a manner consistent with their priority.
