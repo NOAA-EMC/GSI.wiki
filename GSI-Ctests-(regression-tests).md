@@ -49,18 +49,18 @@ Once all ctests complete a summary report for each test will be written to the p
 * At present NOAA-EMC/GSI regression tests are only available on _Hera, Orion, and WCOSS2_.
 
 ### 5. Run RRFS EnKF regression test case:
-The default EnKF case is for global (global_enkf)only. If the PR only includes code changes for GSI, the above regression tests are good.
+The default EnKF case is for global (`global_enkf`)only. If the PR only includes code changes for GSI, the above regression tests are good.
 If the PR has code changes for EnKF, the regression test should be rerun to replace the global EnKF case with the RRFS EnKF case.
 Here are steps to run RRFS EnKF case:
-1) change ENKF_MODE in ush/build.sh
+*  change `ENKF_MODE` in `ush/build.sh`
 from
 `ENKF_MODE=${ENKF_MODE:-"GFS"}`
 to
 `ENKF_MODE=${ENKF_MODE:-"FV3REG"}`
-and recompile both control and your branch code.
-2) run:
-`ctest -R `
-3) check and report the results following the above step.
+and recompile both control branch and your branch.
+*   under your branch build directory, run:
+`ctest -R rrfs_enkf_conv `
+*  check and report the results following the above step.
 
 
 ## How to add a case to ctest
