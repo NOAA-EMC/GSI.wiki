@@ -50,7 +50,7 @@ Once all ctests complete a summary report for each test will be written to the p
 
 ### 5. Run RRFS EnKF regression test case:
 The default EnKF case is for global (`global_enkf`)only. If the PR only includes code changes for GSI, the above regression tests are good.
-If the PR has code changes for EnKF, the regression test should be rerun to replace the global EnKF case with the RRFS EnKF case.
+If the PR has code changes for EnKF, the regression test should be rerun to test the RRFS EnKF case.
 Here are steps to run RRFS EnKF case:
 *  change `ENKF_MODE` in `ush/build.sh`
 from
