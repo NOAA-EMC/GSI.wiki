@@ -57,7 +57,8 @@ from
 `ENKF_MODE=${ENKF_MODE:-"GFS"}`
 to
 `ENKF_MODE=${ENKF_MODE:-"FV3REG"}`
-and recompile both control branch and your branch.
+*   Edit `regression/multi_regression.sh`, replace `global_enkf` with `rrfs_enkf_conv` .
+*   Recompile both control branch and your branch.
 *   under your branch build directory, run:
 `ctest -R rrfs_enkf_conv `
 *  check and report the results following the above step.
