@@ -13,7 +13,7 @@ This is the _update_ for the regression tests. Please remember to include `--rec
 
 ### 3. Run regression tests  
 cd into `build` in the working copy of the branch containing your changes and use the following ctest command to run the cases. 
-*  `ctest -N` lists all available ctests.  Currently 9 tests are available.  
+*  `ctest -N` lists all available ctests.  Currently 6 tests are available.  
 * To launch only the global tests, execute `ctest -R global`.  
 * To concurrently launch multiple tests , execute `ctest -j X` where `X` is the number of tests to concurrently run.  
 
