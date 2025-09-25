@@ -54,9 +54,9 @@ You fork is a separate entity from the official repository.  In order to update 
 
 6. Ensure that your `fix` submodule is sync'd and updated
 
-    `git submodule sync`
+    `git submodule update --init --recursive`
 
-    `git submodule update`
+    The above single command is preferred over `git submodule sync` and `git submodule update`.  The `--recursive` ensures all submodules in the directory tree are updated.
 
 7. Handle potential conflicts
 
